@@ -64,7 +64,7 @@ Requests a link with player with given id
 Returns a offline player with given id
 
 ## Ban offline player
-*PUT /offline/{selector}/ban
+*PUT /offline/{selector}/ban*
 
 Bans and kicks (if online) offline players found by given selector
 
