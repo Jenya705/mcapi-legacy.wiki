@@ -5,7 +5,6 @@ Player object represents **online** player, inherits from offline player and com
 | Field name | Field description |
 |------------|-------------------|
 | uuid       | Player unique id  |
-| type       | Player type       |
 | location   | Player location   |
 | name       | Player name       |
 
@@ -31,4 +30,16 @@ Player id is name or uuid of a player. UUID can be types without dashes
 * @l - all online players which are linked with bot requesting selector
 * *default* - equals to [player id](https://github.com/Jenya705/mcapi/wiki/Player#player-id)
 
-
+## JSON Example
+```json
+{
+  "name": "Jenya705",
+  "uuid": "ca78e928-484b-36ff-bc1e-ade3e86597df",
+  "location": {
+    "world": "overworld",
+    "x": 2840.8328192467225,
+    "y": 67.8749909892947,
+    "z": -1398.2173892822427
+  }
+}
+```
