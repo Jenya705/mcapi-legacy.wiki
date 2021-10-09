@@ -17,3 +17,18 @@ Player object represents **online** player, inherits from offline player and com
 | kick(reason)         | Kicks a player                  |
 | ban(reason)          | Bans a player                   |
 | hasPermission(name)  | Checks if player has permission |
+
+## Concepts
+
+### Player id
+
+Player id is name or uuid of a player. UUID can be types without dashes
+
+### Player selector
+
+* @a - all online players selector
+* @r - random player selector
+* @l - all online players which are linked with bot requesting selector
+* *default* - equals to player id
+
+
