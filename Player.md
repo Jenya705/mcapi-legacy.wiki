@@ -29,6 +29,6 @@ Player id is name or uuid of a player. UUID can be types without dashes
 * @a - all online players selector
 * @r - random player selector
 * @l - all online players which are linked with bot requesting selector
-* *default* - equals to player id
+* *default* - equals to [player id](https://github.com/Jenya705/mcapi/wiki/Player#player-id)
 
 
