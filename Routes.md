@@ -1,32 +1,32 @@
 ## Get player
 *GET /player/{id}*
 
-Returns a player object with a given id
+Returns a [player](https://github.com/Jenya705/mcapi/wiki/Player) object with a given [id](https://github.com/Jenya705/mcapi/wiki/Player#player-id)
 
 ## Get player location
 *GET /player/{id}/location*
 
-Returns a player location object with a given id
+Returns a [player](https://github.com/Jenya705/mcapi/wiki/Player) location object with a given [id](https://github.com/Jenya705/mcapi/wiki/Player#player-id)
 
 ## Send message
 *POST /player/{selector}/send*
 
-Sends a message to players found by a selector
+Sends a message to [players](https://github.com/Jenya705/mcapi/wiki/Player) found by a [selector](https://github.com/Jenya705/mcapi/wiki/Player#player-selector)
 
 ## Ban player
 *PUT /player/{selector}/ban*
 
-Bans and kicks players found by a selector 
+Bans and kicks [players](https://github.com/Jenya705/mcapi/wiki/Player) found by a [selector](https://github.com/Jenya705/mcapi/wiki/Player#player-selector)
 
 ## Kick player
 *DELETE /player/{selector}/kick*
 
-Kicks players found by a selector
+Kicks [players](https://github.com/Jenya705/mcapi/wiki/Player) found by a [selector](https://github.com/Jenya705/mcapi/wiki/Player#player-selector)
 
 ## Get player permission
 *GET /player/{id}/permission/{permission}*
 
-Returns a player permission with given player id and given permission name
+Returns a [players](https://github.com/Jenya705/mcapi/wiki/Player) permission with given [player id](https://github.com/Jenya705/mcapi/wiki/Player#player-id) and given permission name
 
 ## Get bot links
 *GET /bot/{selector}/linked*
