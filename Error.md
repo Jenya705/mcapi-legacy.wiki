@@ -2,11 +2,11 @@ Error object represents server exception.
 
 ## Fields
 
-| Field name | Field description               |
-|------------|---------------------------------|
-| code       | Code                            |
-| namespace  | Namespace (for mcapi - "mcapi") |
-| reason     | Reason                          |
+| Field name | Field description                     |
+|------------|---------------------------------------|
+| code       | Error code                            |
+| namespace  | Error namespace (for mcapi - "mcapi") |
+| reason     | Error reason                          |
 
 ## Concepts
 
