@@ -6,7 +6,7 @@ Returns a [player](https://github.com/Jenya705/mcapi/wiki/Player) object with a 
 ## Get player location
 *GET /player/{id}/location*
 
-Returns a [player](https://github.com/Jenya705/mcapi/wiki/Player) location object with a given [id](https://github.com/Jenya705/mcapi/wiki/Player#player-id)
+Returns a [player](https://github.com/Jenya705/mcapi/wiki/Player) [location](https://github.com/Jenya705/mcapi/wiki/Location) object with a given [id](https://github.com/Jenya705/mcapi/wiki/Player#player-id)
 
 ## Send message
 *POST /player/{selector}/send*
