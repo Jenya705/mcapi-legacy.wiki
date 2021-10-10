@@ -21,7 +21,7 @@ Player object represents **online** player, inherits from offline player and com
 
 ### Player id
 
-Player id is name or uuid of a player. UUID can be types without dashes
+Player id is name or uuid of a player. UUID can be typed without dashes
 
 ### Player selector
 
