@@ -61,12 +61,12 @@ Requests a link with player with given id
 ## Get offline player
 *GET /offline/{id}*
 
-Returns a [offline player](https://github.com/Jenya705/mcapi/wiki/Offline-player) with given id
+Returns a [offline player](https://github.com/Jenya705/mcapi/wiki/Offline-player) with given [id](https://github.com/Jenya705/mcapi/wiki/Offline-player#offline-player-id)
 
 ## Ban offline player
 *PUT /offline/{selector}/ban*
 
-Bans and kicks (if online) [offline players](https://github.com/Jenya705/mcapi/wiki/Offline-player) found by given selector
+Bans and kicks (if online) [offline players](https://github.com/Jenya705/mcapi/wiki/Offline-player) found by given [selector](https://github.com/Jenya705/mcapi/wiki/Offline-player#offline-player-selector)
 
 
 
