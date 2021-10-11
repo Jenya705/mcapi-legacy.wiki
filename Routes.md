@@ -31,7 +31,7 @@ Returns a [players](https://github.com/Jenya705/mcapi/wiki/Player) permission wi
 ## Get bot links
 *GET /bot/{selector}/linked*
 
-Returns a bot links with given selector
+Returns a [bot links](https://github.com/Jenya705/mcapi/wiki/Player-list) with given selector
 
 ## Get bot global permission
 *GET /bot/{selector}/permission/{permission}*
