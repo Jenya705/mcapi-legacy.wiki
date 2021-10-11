@@ -36,12 +36,12 @@ Returns a [bot links](https://github.com/Jenya705/mcapi/wiki/Player-list) with g
 ## Get bot global permission
 *GET /bot/{selector}/permission/{permission}*
 
-Returns a bot global permission with given selector and given permission name
+Returns a bot [global permission](https://github.com/Jenya705/mcapi/wiki/Permission#global-permission) with given selector and given permission name
 
 ## Get bot target permission
 *GET /bot/{selector}/permission/{permission}/{target}*
 
-Returns a bot target permission with given selector, given permission name and given target
+Returns a bot [target permission](https://github.com/Jenya705/mcapi/wiki/Permission#target-permission) with given selector, given permission name and given target
 
 ## Create command
 *POST /command*
