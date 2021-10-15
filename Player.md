@@ -35,6 +35,7 @@ Player id is name or uuid of a player. UUID can be typed without dashes
 {
   "name": "Jenya705",
   "uuid": "ca78e928-484b-36ff-bc1e-ade3e86597df",
+  "type": "player",
   "location": {
     "world": "overworld",
     "x": 2840.8328192467225,
