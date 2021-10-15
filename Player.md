@@ -7,6 +7,7 @@ Player object represents **online** player, inherits from offline player and com
 | uuid       | Player unique id  |
 | location   | Player location   |
 | name       | Player name       |
+| type       | Player type       |
 
 ## Methods
 
