@@ -24,11 +24,7 @@
 ```json
 {
   "watchers": [
-    {
-      "name": "Jenya705",
-      "uuid": "ca78e928-484b-36ff-bc1e-ade3e86597df",
-      "type": "player"
-    }
+    "ca78e928-484b-36ff-bc1e-ade3e86597df"
   ],
   "inventory": {
     "size": 28
