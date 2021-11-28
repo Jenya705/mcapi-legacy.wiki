@@ -6,7 +6,6 @@ Block object represents **placed** block
 |------------|--------------------------------------|
 | Location   | Block location                       |
 | Material   | Block material                       |
-| BlockData  | Block data. Depends on the material. |
 
 ## JSON example
 ```json
